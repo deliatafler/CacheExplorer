@@ -1,5 +1,28 @@
 # CacheExplorer Release Notes
 
+## 0.2.0-beta.1
+
+This prerelease adds experimental Aurora Viewer texture-cache support to the
+Qt GUI. The official Second Life and Firestorm cache formats remain supported.
+CacheExplorer is standalone and does not require or link against any viewer.
+
+* Open local Aurora caches and browse cached JPEG2000 and BC7 textures, preview
+  them, and export individual or selected textures to PNG. Aurora caches are
+  opened read-only using the local installation's existing cache key.
+* Use Find UUID when the original texture UUID is known. Gallery and Table
+  display opaque cache keys for Aurora records whose UUIDs are not available.
+* Aurora compatibility was tested on Windows, macOS, and Linux, but remains
+  experimental because Aurora can change its cache format between releases.
+  The CLI continues to support legacy caches only.
+* Some entries cannot preview because the cache holds incomplete data.
+  BC7 exports use the finest mip level present in the cache, which may be
+  smaller than the original image.
+
+Packages: Windows x64 installer and portable ZIP, Apple Silicon macOS DMG, and
+Ubuntu 24.04 and 26.04 x86-64 DEBs. Use `SHA256SUMS.txt` to verify downloads.
+The Windows installer is unsigned, and the macOS bundle is ad-hoc signed but
+not notarized. See `docs/qt-user-guide.md` for setup and limitations.
+
 ## 0.1.0
 
 CacheExplorer 0.1.0 is the first stable cross-platform release of the standalone

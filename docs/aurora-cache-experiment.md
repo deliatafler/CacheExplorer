@@ -181,8 +181,8 @@ Add macOS Keychain and Linux Secret Service access with the same in-memory-only
 key handling. Package dependencies and first-access prompts must be documented
 and tested on physical or desktop-VM systems.
 
-Status: implementation complete on the experiment branch; physical-platform
-validation is pending. `AuroraCacheKeyProvider` separates cache reading from
+Status: implementation complete on the experiment branch.
+`AuroraCacheKeyProvider` separates cache reading from
 credential retrieval. The default provider reads Aurora's generic credential
 identified by service `Aurora Viewer cache` and account `disk cache key v1`
 through Windows Credential Manager, macOS Keychain, or freedesktop Secret
@@ -218,7 +218,10 @@ hide legacy-only Body/Cache index columns and Recent changes filtering, and
 offer only meaningful Aurora sort choices. The validation checklist has a
 separate physical-platform Aurora pass covering credential access, JPEG2000 and
 BC7 browsing, UUID lookup, export, live refresh, and non-secret diagnostics.
-Physical macOS and Ubuntu real-cache validation remains the release gate.
+The maintainer reported successful real-cache testing on macOS and Linux.
+On Windows, the test build also loaded a live Aurora Photography Edition
+cache and rendered Gallery thumbnails. These checks support a prerelease;
+they do not yet establish compatibility across future Aurora upgrades.
 
 ## Questions for Aurora maintainers
 

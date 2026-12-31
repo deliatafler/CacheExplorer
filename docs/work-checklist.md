@@ -125,6 +125,7 @@ changelog.
   Linux Secret Service backends, and Aurora's read-only `cache.key` fallback.
 - [x] Add cross-platform Aurora default/custom-cache discovery, format-aware
   Table/Gallery labels and controls, and an Aurora GUI validation matrix.
-- [ ] Validate Aurora cache open, Gallery browsing, UUID lookup, and PNG export
-  against physical macOS and Ubuntu installations before considering Aurora
+- [x] Complete initial human Aurora cache testing on macOS and Linux.
+- [ ] Verify packaged builds and assemble a draft `0.2.0-beta.1` prerelease.
+- [ ] Validate compatibility across Aurora upgrades before considering Aurora
   support non-experimental.

@@ -291,7 +291,8 @@ unavailable or missing the entry, the default provider reads Aurora's exact
 access is read-only. The provider never creates, replaces, or deletes keys.
 macOS may present the normal Keychain access prompt. Linux builds require
 `libsecret-1-dev`; packages dynamically depend on the distribution's libsecret
-runtime. Physical macOS and Ubuntu real-cache validation remains pending.
+runtime. The maintainer reported successful macOS and Linux real-cache
+testing. Aurora support remains experimental for the 0.2.0-beta.1 prerelease.
 
 ### TextureRebuilder
 

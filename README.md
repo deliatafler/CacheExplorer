@@ -22,10 +22,10 @@ Many real cache entries are expected to be incomplete or undecodable because
 viewers use progressive JPEG2000 texture caching. CacheExplorer treats those
 entries as ordinary no-preview cases, not application failures.
 
-Experimental Aurora Viewer cache support is being developed on the
-`codex/aurora-cache-experiment` branch. It is not part of the 0.1.0 support
-promise yet; see `docs/aurora-cache-experiment.md` for its current validation
-status and security boundary.
+The 0.2.0-beta.1 prerelease introduces experimental Aurora Viewer cache
+support in the Qt GUI on Windows, macOS, and Linux. It is not part of the
+stable 0.1.0 release. See `docs/qt-user-guide.md` for usage and
+`docs/aurora-cache-experiment.md` for validation and format limitations.
 
 Feedback and bug reports are collected through
 [GitHub Issues](https://github.com/deliatafler/CacheExplorer/issues). For GUI
